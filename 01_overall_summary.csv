@@ -1,0 +1,14 @@
+Metric,Value
+Total Claims,30296.0
+Total Line Items,194566.0
+Unique Members,0.0
+Unique Providers,6785.0
+Upcoded Claims (Header),1296.0
+Upcoding Rate (Header) %,4.277792447847901
+Upcoded Rows,8388.0
+Upcoding Rate (Row) %,4.31113349711666
+Total Header Charges,3093970210.13
+Upcoded Header Charges,86670416.8
+Average Header Charge,15901.905832108385
+Median Header Charge,1875.0
+Average Expected Payment (header),165.1871257568126

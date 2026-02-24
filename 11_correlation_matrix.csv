@@ -1,0 +1,8 @@
+,total_charges_header,expected_payment_header,total_charges_line,units,length_of_stay,allowed_amount_line,unit_cost
+total_charges_header,1.0,0.061,0.371,0.014,0.689,0.005,0.459
+expected_payment_header,0.061,1.0,0.059,-0.0,-0.091,0.315,0.022
+total_charges_line,0.371,0.059,1.0,0.069,0.232,0.208,0.655
+units,0.014,-0.0,0.069,1.0,0.031,0.013,-0.017
+length_of_stay,0.689,-0.091,0.232,0.031,1.0,-0.03,0.309
+allowed_amount_line,0.005,0.315,0.208,0.013,-0.03,1.0,0.085
+unit_cost,0.459,0.022,0.655,-0.017,0.309,0.085,1.0
